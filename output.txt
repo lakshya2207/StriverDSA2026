@@ -1,3 +1,10 @@
-9 8 7 
-6 5 4 
-3 2 1 
+Enter 10 numbers:
+
+Sum : 177
+Average : 17.7
+Largest : 99
+Smallest : -45
+Even count : 3
+Odd count : 7
+Positive count : 8
+Negative count : 2
